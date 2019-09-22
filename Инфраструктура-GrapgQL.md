@@ -4,3 +4,4 @@
 4. Кастомный `DocumentIOResolveFieldContext`. Из него можно вытащить фильтр, получить аргумент из поля input не указывая его
 5. Кастомный `DocumentIOUserContext` для передачи HttpContext'a и сервисов
 6. Абстракции `IDocumentIOResolver` и `IDocumentIOValidation`
+7. Базовый фильтр и тип к нему
